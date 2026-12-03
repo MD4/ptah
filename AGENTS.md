@@ -1,5 +1,8 @@
 # AGENTS.md
 
+> PTAH v1 is superseded by `~/projects/ptah-v2`: new work, plans and designs go
+> there. Change this repository only when a task names it.
+
 Guidance for AI coding agents working in the PTAH repository.
 
 ## Overview
